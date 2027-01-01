@@ -1,4 +1,4 @@
-## Hi there 👋
+## Blue Heron's GitHub Profile 🦉
 
 <!--
 **blueheron786/blueheron786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
